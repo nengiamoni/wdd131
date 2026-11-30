@@ -31,6 +31,7 @@ h1 {
 
 input {
     flex: 1;
+    min-width: 0;
     padding: 10px;
     font-size: 1rem;
 }
@@ -49,7 +50,45 @@ ul {
 }
 
 li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     margin: 10px 0;
     padding: 8px;
     background-color: #eee;
+}
+
+/* Delete button styling */
+.delete {
+    width: fit-content;
+    padding: 5px 8px;
+    margin-left: 10px;
+    background-color: transparent;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    opacity: 0.8;
+}
+
+/* Responsive styling for smaller screens */
+@media screen and (max-width: 480px) {
+    main {
+        padding: 15px;
+    }
+
+    .input-container {
+        flex-direction: column;
+    }
+
+    .input-container button {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
 }

@@ -4,8 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="A Book of Mormon Top 10 chapters application.">
     <meta name="author" content="Favour Amoni">
+
     <title>Book of Mormon Top 10</title>
 
     <link rel="stylesheet" href="styles/bom.css">
@@ -13,18 +15,29 @@
 </head>
 
 <body>
+
     <main>
         <h1>📖 Book of Mormon - Top 10</h1>
 
-        <label for="favchap">Enter your favorite Book of Mormon chapter:</label>
+        <label for="favchap">
+            Enter your favorite Book of Mormon chapter:
+        </label>
 
         <div class="input-container">
-            <input type="text" id="favchap" placeholder="Alma 5">
-            <button type="button">Add Chapter</button>
+
+            <input type="text" id="favchap" name="favchap" placeholder="Alma 5"
+                aria-label="Enter your favorite Book of Mormon chapter">
+
+            <button type="button">
+                Add Chapter
+            </button>
+
         </div>
 
-        <ul id="list"></ul>
+        <ul id="list" aria-label="Favorite Book of Mormon chapters"></ul>
+
     </main>
+
 </body>
 
 </html>
